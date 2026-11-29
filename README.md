@@ -1,6 +1,6 @@
 # stutter
 
-a shared Vile configuration reader for V applications.
+a shared [Vile](https://gitly.divio.city/me/vile) configuration reader for V applications.
 
 ## TL;DR
 
