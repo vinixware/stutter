@@ -1,6 +1,6 @@
 # stutter
 
-a shared [Vile](https://gitly.divio.city/me/vile) configuration reader for V applications.
+[Vile](https://github.com/vinixware/vile) configuration reading module for V programs
 
 ## TL;DR
 
